@@ -1,0 +1,63 @@
+/* General body settings */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('background.jpg'); /* me image peru ivvandi */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container with semi-transparent background */
+.container {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+/* Logo */
+.logo h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Input fields */
+input {
+    display: block;
+    width: 250px;
+    margin: 10px auto;
+    padding: 10px;
+    border: 1px solid #E5E7EB;
+    border-radius: 5px;
+}
+
+/* Input focus */
+input:focus {
+    border: 2px solid #3B82F6;
+    box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+}
+
+/* Invalid input */
+input:invalid {
+    border: 2px solid red;
+}
+
+/* Button */
+button {
+    background-color: #596D48;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
